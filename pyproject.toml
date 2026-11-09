@@ -2,12 +2,23 @@
 name = "fair-kmeans"
 version = "0.1.5"
 description = "Fair K-Means produces a fair clustering assignment according to the fairness definition of Chierichetti et al. Each point has a binary color, and the goal is to assign the points to clusters such that the number of points with different colors in each cluster is the same and the cost of the clusters is minimized."
-authors = ["Melanie Schmidt <mschmidt@hhu.de>", "Giulia Baldini <giulia.baldini@hhu.de>"]
+authors = [
+    "Melanie Schmidt <mschmidt@hhu.de>",
+    "Giulia Baldini <giulia.baldini@hhu.de>"
+    ]
 readme = "README.md"
 license = "MIT"
 packages = [
     { include = "fair_kmeans" }
 ]
+classifiers = [
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: Implementation :: CPython",
+]
+
+[tool.poetry.urls]
+Homepage = "https://clustering-toolkit.algo.hhu.de/K-Means_Clustering"
+Repository = "https://github.com/algo-hhu/fair-kmeans"
 
 [tool.poetry.dependencies]
 python = "^3.12"
