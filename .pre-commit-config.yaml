@@ -1,26 +1,27 @@
 repos:
 - repo: https://github.com/pre-commit/pre-commit-hooks
-  rev: v4.0.1
+  rev: v6.0.0   # per `pre-commit autoupdate` aktualisieren
   hooks:
   - id: end-of-file-fixer
-    exclude: \\w+.pdf
+    exclude: \.pdf$
   - id: trailing-whitespace
-    exclude: \\w+.pdf
+    exclude: \.pdf$
 - repo: https://github.com/psf/black
-  rev: 22.3.0
+  rev: 26.12.0   # per autoupdate
   hooks:
   - id: black
 - repo: https://github.com/pycqa/isort
-  rev: 5.12.0
+  rev: 10.0.0b3   # per autoupdate
   hooks:
   - id: isort
 - repo: https://github.com/PyCQA/flake8
-  rev: 7.0.0
+  rev: 7.5.0    # per autoupdate
   hooks:
   - id: flake8
-    additional_dependencies: ["flake8-bugbear==21.4.3"]
+    additional_dependencies: ["flake8-bugbear"]   # Pin bei Bedarf manuell aktuell halten
 - repo: https://github.com/pre-commit/mirrors-mypy
-  rev: v1.10.0
+  rev: v2.4.1  # per autoupdate
   hooks:
   - id: mypy
+    additional_dependencies: ["numpy", "scikit-learn"]
     args: ["--install-types", "--non-interactive"]
